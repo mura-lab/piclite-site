@@ -1,2 +1,0 @@
-# piclite-site
-PicLite
